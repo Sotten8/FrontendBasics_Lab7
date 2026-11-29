@@ -1,0 +1,12 @@
+.goods-title {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.goods-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding-bottom: 30px;
+}
