@@ -1,0 +1,24 @@
+#education,
+#education + p {
+  cursor: pointer;
+}
+
+.first-color-primary {
+  color: #ff98bb;
+  background-color: #3e2424;
+}
+
+.first-color-secondary {
+  color: #0e133e;
+  background-color: #52b3a4;
+}
+
+.second-color-primary {
+  color: #0e133e;
+  background-color: #52b3a4;
+}
+
+.second-color-secondary {
+  color: #ff98bb;
+  background-color: #3e2424;
+}
