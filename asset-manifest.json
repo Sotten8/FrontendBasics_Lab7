@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/FrontendBasics_Lab7/static/css/main.8cce20ab.css",
+    "main.js": "/FrontendBasics_Lab7/static/js/main.2eb07543.js",
+    "index.html": "/FrontendBasics_Lab7/index.html",
+    "main.8cce20ab.css.map": "/FrontendBasics_Lab7/static/css/main.8cce20ab.css.map",
+    "main.2eb07543.js.map": "/FrontendBasics_Lab7/static/js/main.2eb07543.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8cce20ab.css",
+    "static/js/main.2eb07543.js"
+  ]
+}
